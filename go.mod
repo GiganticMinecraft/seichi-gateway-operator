@@ -3,7 +3,7 @@ module github.com/GiganticMinecraft/seichi-gateway-operator
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.38.0
+	github.com/onsi/ginkgo/v2 v2.39.0
 	github.com/onsi/gomega v1.46.0
 	github.com/samber/lo v1.53.0
 	k8s.io/apimachinery v0.37.4
